@@ -11,10 +11,19 @@ const index = read('kinara-evidence-index.json');
 const log = [];
 const changed = new Set();
 const reviewDate = '2026-11-30';
-async function query(name, token) {
+let lastQuery = 0;
+async function query(name, token, retry = true) {
+  const delay = Math.max(0, lastQuery + 350 - Date.now());
+  if (delay) await new Promise(resolve => setTimeout(resolve, delay));
+  lastQuery = Date.now();
   const params = new URLSearchParams({'query.spons':name, pageSize:'25', sort:'LastUpdatePostDate:desc'});
   if (token) params.set('pageToken',token);
   const response = await fetch('https://clinicaltrials.gov/api/v2/studies?' + params, {signal:AbortSignal.timeout(20000)});
+  if ((response.status === 429 || response.status === 503) && retry) {
+    const wait = Number(response.headers.get('retry-after')) || 4;
+    await new Promise(resolve => setTimeout(resolve, Math.min(60, Math.max(1, wait)) * 1000));
+    return query(name, token, false);
+  }
   if (!response.ok) throw Error('ClinicalTrials.gov HTTP ' + response.status);
   const result = await response.json();
   if (!Array.isArray(result.studies)) throw Error('Réponse registre invalide');
@@ -69,7 +78,7 @@ async function main() {
     for (const [key, entry] of Object.entries(index.entries)) {
       const id = entry.issuer.id;
       const group = index.issuerIndex[id] ||= {issuerId:id,cik:entry.issuer.cik,recordKeys:[],listingKeys:[]};
-      group.recordKeys.push(key);group.listingKeys = [...new Set([...group.listingKeys,...entry.listingKeys])];
+      group.recordKeys.push(key);group.listingKeys = [...new Set([...group.listingKeys,...(entry.listingKeys||[key])])];
     }
     write('kinara-evidence-index.json',index);
     market.generatedAt = now;
