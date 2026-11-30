@@ -1,0 +1,25 @@
+name: Vérifier les protocoles du catalogue étendu
+on:
+  push:
+    branches: [kinara/revue-catalogue-2026-11-30]
+    paths: ['revue-2026-11-30/complements.cjs', '.github/workflows/revue-complements.yml']
+permissions:
+  contents: write
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node revue-2026-11-30/complements.cjs
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add revue-2026-11-30/protocoles-catalogue.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Documenter les protocoles du catalogue étendu'
+            git push origin HEAD:refs/heads/kinara/revue-catalogue-2026-11-30
+          fi
