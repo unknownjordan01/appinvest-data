@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-03.1",
+  "version": "2026-12-03.2",
   "asOf": "2026-11-14",
   "sources": {
     "t-fin": {
@@ -2003,8 +2003,8 @@
     }
   ],
   "collection": {
-    "checkedAt": "2026-12-03T00:09:21.376926Z",
-    "added": 2,
+    "checkedAt": "2026-12-03T23:58:40.248264Z",
+    "added": 0,
     "checks": [
       {
         "slug": "atyr",
