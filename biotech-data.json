@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-01.1",
+  "version": "2026-12-03.1",
   "asOf": "2026-11-14",
   "sources": {
     "t-fin": {
@@ -1354,6 +1354,22 @@
   ],
   "remoteNews": [
     {
+      "slug": "maat",
+      "title": "December 2, 2026: MaaT Pharma Announces Strategic Portfolio Prioritization and Intention to Discontinue the Phase 2b PHOEBUS Trial",
+      "link": "https://www.maatpharma.com/december-2-2026-maat-pharma-announces-strategic-portfolio-prioritization-and-intention-to-discontinue-the-phase-2b-phoebus-trial/",
+      "date": "2026-12-02T17:59:22Z",
+      "dateRaw": "Wed, 02 Dec 2026 17:59:22 +0000",
+      "retrievedAt": "2026-12-03T00:09:21.376926Z"
+    },
+    {
+      "slug": "tiziana",
+      "title": "Tiziana Life Sciences Announces Purchase of Shares by Chief Executive Officer",
+      "link": "https://tizianalifesciences.gcs-web.com/news-releases/news-release-details/tiziana-life-sciences-announces-purchase-shares-chief-4",
+      "date": "2026-12-02T14:00:00Z",
+      "dateRaw": "Wed, 02 Dec 2026 09:00:00 -0500",
+      "retrievedAt": "2026-12-03T00:09:21.376926Z"
+    },
+    {
       "slug": "capricor",
       "title": "Capricor Therapeutics to Host Conference Call to Provide Deramiocel Program Update",
       "link": "https://www.capricor.com/investors/news-events/press-releases/detail/362/capricor-therapeutics-to-host-conference-call-to-provide",
@@ -1987,8 +2003,8 @@
     }
   ],
   "collection": {
-    "checkedAt": "2026-12-01T23:56:24.082839Z",
-    "added": 0,
+    "checkedAt": "2026-12-03T00:09:21.376926Z",
+    "added": 2,
     "checks": [
       {
         "slug": "atyr",
