@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-07.1",
+  "version": "2026-12-08.1",
   "asOf": "2026-11-14",
   "sources": {
     "t-fin": {
@@ -1354,6 +1354,14 @@
   ],
   "remoteNews": [
     {
+      "slug": "capricor",
+      "title": "Capricor Releases Additional Analyses Supporting HOPE-3 Results for Deramiocel in Duchenne Muscular Dystrophy",
+      "link": "https://www.capricor.com/investors/news-events/press-releases/detail/363/capricor-releases-additional-analyses-supporting-hope-3",
+      "date": "2026-12-08T14:00:00Z",
+      "dateRaw": "Tue, 08 Dec 26 09:00:00 -0500",
+      "retrievedAt": "2026-12-08T23:14:59.718580Z"
+    },
+    {
       "slug": "maat",
       "title": "December 2, 2026: MaaT Pharma Announces Strategic Portfolio Prioritization and Intention to Discontinue the Phase 2b PHOEBUS Trial",
       "link": "https://www.maatpharma.com/december-2-2026-maat-pharma-announces-strategic-portfolio-prioritization-and-intention-to-discontinue-the-phase-2b-phoebus-trial/",
@@ -2003,8 +2011,8 @@
     }
   ],
   "collection": {
-    "checkedAt": "2026-12-07T23:19:19.435915Z",
-    "added": 0,
+    "checkedAt": "2026-12-08T23:14:59.718580Z",
+    "added": 1,
     "checks": [
       {
         "slug": "atyr",
