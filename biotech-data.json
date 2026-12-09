@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08.1",
+  "version": "2026-12-09.1",
   "asOf": "2026-11-14",
   "sources": {
     "t-fin": {
@@ -1931,6 +1931,14 @@
     },
     {
       "slug": "proqr",
+      "title": "ProQR Announces Positive Full Phase 1 Results for AX-0810 and Additional Preclinical Proof of Concept for AX-0811 in Cholestatic Disease",
+      "link": "https://www.proqr.com/node/2173364",
+      "date": null,
+      "dateRaw": "Wed, 12/09/2026 - 22:05",
+      "retrievedAt": "2026-12-09T23:21:48.859898Z"
+    },
+    {
+      "slug": "proqr",
       "title": "ProQR Announces Third Quarter 2026 Operating and Financial Results",
       "link": "https://www.proqr.com/node/2173362",
       "date": null,
@@ -2011,7 +2019,7 @@
     }
   ],
   "collection": {
-    "checkedAt": "2026-12-08T23:14:59.718580Z",
+    "checkedAt": "2026-12-09T23:21:48.859898Z",
     "added": 1,
     "checks": [
       {
