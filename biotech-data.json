@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-14.1",
+  "version": "2026-12-16.1",
   "asOf": "2026-11-14",
   "sources": {
     "t-fin": {
@@ -1955,6 +1955,14 @@
     },
     {
       "slug": "proqr",
+      "title": "ProQR Announces Nomination of Frank Watanabe to its Board of Directors",
+      "link": "https://www.proqr.com/node/2173366",
+      "date": null,
+      "dateRaw": "Tue, 12/15/2026 - 13:00",
+      "retrievedAt": "2026-12-16T09:51:37.257648Z"
+    },
+    {
+      "slug": "proqr",
       "title": "ProQR Announces Positive Full Phase 1 Results for AX-0810 and Additional Preclinical Proof of Concept for AX-0811 in Cholestatic Disease",
       "link": "https://www.proqr.com/node/2173364",
       "date": null,
@@ -2043,8 +2051,8 @@
     }
   ],
   "collection": {
-    "checkedAt": "2026-12-14T23:36:18.207960Z",
-    "added": 2,
+    "checkedAt": "2026-12-16T09:51:37.257648Z",
+    "added": 1,
     "checks": [
       {
         "slug": "atyr",
@@ -2053,8 +2061,8 @@
       },
       {
         "slug": "biocryst",
-        "ok": true,
-        "count": 10
+        "ok": false,
+        "error": "Flux vide ou sans liens HTTPS exploitables"
       },
       {
         "slug": "capricor",
