@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-16.1",
+  "version": "2026-12-17.1",
   "asOf": "2026-11-14",
   "sources": {
     "t-fin": {
@@ -1354,6 +1354,22 @@
   ],
   "remoteNews": [
     {
+      "slug": "atyr",
+      "title": "aTyr Pharma Announces Plans to Submit IND Application for Phase 1 Study of NRP2-Targeting Antibody ATYR2810 in Osteosarcoma",
+      "link": "https://investors.atyrpharma.com/news-releases/news-release-details/atyr-pharma-announces-plans-submit-ind-application-phase-1-study",
+      "date": "2026-12-16T13:00:00Z",
+      "dateRaw": "Wed, 16 Dec 2026 08:00:00 -0500",
+      "retrievedAt": "2026-12-17T02:28:24.794684Z"
+    },
+    {
+      "slug": "biocryst",
+      "title": "BioCryst Reports Positive Early Clinical Data from Ongoing Study of BCX17725 in People Living with Netherton Syndrome",
+      "link": "https://ir.biocryst.com/news-releases/news-release-details/biocryst-reports-positive-early-clinical-data-ongoing-study",
+      "date": "2026-12-16T12:00:51Z",
+      "dateRaw": "Wed, 16 Dec 2026 07:00:51 -0500",
+      "retrievedAt": "2026-12-17T02:28:24.794684Z"
+    },
+    {
       "slug": "biocryst",
       "title": "BioCryst to Host Conference Call to Report Early Clinical Data from the Ongoing Study of BCX17725 in Netherton Syndrome on December 16",
       "link": "https://ir.biocryst.com/news-releases/news-release-details/biocryst-host-conference-call-report-early-clinical-data-ongoing",
@@ -2051,8 +2067,8 @@
     }
   ],
   "collection": {
-    "checkedAt": "2026-12-16T09:51:37.257648Z",
-    "added": 1,
+    "checkedAt": "2026-12-17T02:28:24.794684Z",
+    "added": 2,
     "checks": [
       {
         "slug": "atyr",
@@ -2061,8 +2077,8 @@
       },
       {
         "slug": "biocryst",
-        "ok": false,
-        "error": "Flux vide ou sans liens HTTPS exploitables"
+        "ok": true,
+        "count": 10
       },
       {
         "slug": "capricor",
