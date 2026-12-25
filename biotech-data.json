@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-24.1",
+  "version": "2026-12-25.1",
   "asOf": "2026-11-14",
   "sources": {
     "t-fin": {
@@ -1354,6 +1354,22 @@
   ],
   "remoteNews": [
     {
+      "slug": "tiziana",
+      "title": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder",
+      "link": "https://tizianalifesciences.gcs-web.com/news-releases/news-release-details/tiziana-life-sciences-announces-acquisition-shares-executive-0",
+      "date": "2026-12-24T14:00:00Z",
+      "dateRaw": "Thu, 24 Dec 2026 09:00:00 -0500",
+      "retrievedAt": "2026-12-25T02:36:49.142936Z"
+    },
+    {
+      "slug": "tiziana",
+      "title": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
+      "link": "https://tizianalifesciences.gcs-web.com/news-releases/news-release-details/tiziana-life-sciences-announces-acquisition-shares-chief",
+      "date": "2026-12-24T12:00:00Z",
+      "dateRaw": "Thu, 24 Dec 2026 07:00:00 -0500",
+      "retrievedAt": "2026-12-25T02:36:49.142936Z"
+    },
+    {
       "slug": "atyr",
       "title": "aTyr Pharma Announces Plans to Submit IND Application for Phase 1 Study of NRP2-Targeting Antibody ATYR2810 in Osteosarcoma",
       "link": "https://investors.atyrpharma.com/news-releases/news-release-details/atyr-pharma-announces-plans-submit-ind-application-phase-1-study",
@@ -2067,8 +2083,8 @@
     }
   ],
   "collection": {
-    "checkedAt": "2026-12-24T02:40:24.286746Z",
-    "added": 0,
+    "checkedAt": "2026-12-25T02:36:49.142936Z",
+    "added": 2,
     "checks": [
       {
         "slug": "atyr",
